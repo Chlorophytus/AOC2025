@@ -1,7 +1,6 @@
 #include <cstdint>
 #include <cstdlib>
 #include <forward_list>
-#include <functional>
 #include <iostream>
 
 int main(int argc, char **argv) {
